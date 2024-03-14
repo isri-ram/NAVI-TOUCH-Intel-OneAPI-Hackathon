@@ -33,7 +33,7 @@ Clone the project
 
 ## Support
 
-For support, email sriram@karunya.edu.in 
+For support, email sriram.mssn@gmail.com 
 
 ## 🔗 Links
 [My Linkedin](https://www.linkedin.com/in/sriramms/)
