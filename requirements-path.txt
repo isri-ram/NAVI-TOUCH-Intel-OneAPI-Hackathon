@@ -1,0 +1,3 @@
+# Adds what is needed to train and use the path model.
+-r requirements.txt
+tensorflow>=2.18
